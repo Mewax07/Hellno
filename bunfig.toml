@@ -1,0 +1,5 @@
+name = "qobj"
+type = "module"
+
+[default]
+run = "src/cli.ts"
